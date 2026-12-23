@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:05:04.003849Z",
+  "updated": "2026-12-23T00:39:23.942033Z",
   "books": [
     {
       "title": "The Drowning Kind",
@@ -46,7 +46,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 4,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Drowning%20Kind%20Jennifer%20McMahon/page-1"
         },
@@ -174,7 +174,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 40,
+          "holds": 41,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Shadow%20of%20What%20Was%20Lost%20James%20Islington/page-1"
         },
@@ -182,7 +182,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 19,
+          "holds": 20,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Shadow%20of%20What%20Was%20Lost%20James%20Islington/page-1"
         },
@@ -200,7 +200,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 41,
+          "holds": 42,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Shadow%20of%20What%20Was%20Lost%20James%20Islington/page-1"
         },
@@ -249,7 +249,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 12,
+          "holds": 10,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Mazywood%20Tananarive%20Due/page-1"
         }
@@ -292,7 +292,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 26,
+          "holds": 25,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Mestra%20Madeline%20Miller/page-1"
         },
@@ -315,7 +315,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 23,
+          "holds": 22,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Mestra%20Madeline%20Miller/page-1"
         },
@@ -680,7 +680,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 10,
+          "holds": 9,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Immortalists%20Chloe%20Benjamin/page-1"
         },
@@ -788,8 +788,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -929,7 +929,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 19,
-          "holds": 125,
+          "holds": 123,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Dead%20Beat%20Leigh%20Bardugo/page-1"
         },
@@ -953,7 +953,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 70,
-          "holds": 952,
+          "holds": 956,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Partita%20Barbara%20Kingsolver/page-1"
         },
@@ -979,7 +979,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 70,
-          "holds": 794,
+          "holds": 790,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Partita%20Barbara%20Kingsolver/page-1"
         },
@@ -987,7 +987,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 101,
-          "holds": 711,
+          "holds": 703,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Partita%20Barbara%20Kingsolver/page-1"
         },
@@ -1034,7 +1034,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 27,
-          "holds": 165,
+          "holds": 164,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Under%20Story%20Chloe%20Benjamin/page-1"
         },
@@ -1079,8 +1079,8 @@
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Tipping%20the%20Velvet%20Sarah%20Waters/page-1"
         },
         "Montgomery County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -1231,7 +1231,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 56,
-          "holds": 334,
+          "holds": 331,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Disappearers%20Marlon%20James/page-1"
         },
@@ -1247,7 +1247,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 72,
+          "holds": 73,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-The%20Disappearers%20Marlon%20James/page-1"
         }
@@ -1257,7 +1257,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 50,
-          "holds": 380,
+          "holds": 379,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Disappearers%20Marlon%20James/page-1"
         },
@@ -1270,7 +1270,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 30,
+          "holds": 31,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-The%20Disappearers%20Marlon%20James/page-1"
         }
@@ -1361,7 +1361,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 11,
-          "holds": 86,
+          "holds": 84,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Biological%20War%3A%20A%20Scenario%20Annie%20Jacobsen/page-1"
         },
@@ -1369,7 +1369,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 20,
-          "holds": 44,
+          "holds": 43,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Biological%20War%3A%20A%20Scenario%20Annie%20Jacobsen/page-1"
         },
@@ -1571,7 +1571,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 13,
+          "holds": 12,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Case%20Histories%20Kate%20Atkinson/page-1"
         },
@@ -1644,7 +1644,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 14,
+          "holds": 13,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Bluebird%2C%20Bluebird%20Attica%20Locke/page-1"
         },
@@ -1749,7 +1749,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 5,
+          "holds": 4,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Jonathan%20Strange%20%26%20Mr%20Norrell%20Susanna%20Clarke/page-1"
         },
@@ -1767,7 +1767,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 9,
+          "holds": 10,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Jonathan%20Strange%20%26%20Mr%20Norrell%20Susanna%20Clarke/page-1"
         },
@@ -1775,7 +1775,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 5,
+          "holds": 4,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Jonathan%20Strange%20%26%20Mr%20Norrell%20Susanna%20Clarke/page-1"
         },
@@ -1809,7 +1809,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 13,
-          "holds": 43,
+          "holds": 42,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-A%20Trade%20of%20Blood%20Robert%20Jackson%20Bennett/page-1"
         },
@@ -1835,7 +1835,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 50,
+          "holds": 51,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-A%20Trade%20of%20Blood%20Robert%20Jackson%20Bennett/page-1"
         },
@@ -1843,7 +1843,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 10,
-          "holds": 50,
+          "holds": 48,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-A%20Trade%20of%20Blood%20Robert%20Jackson%20Bennett/page-1"
         },
@@ -2073,7 +2073,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 14,
-          "holds": 4,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Terror%20Dan%20Simmons/page-1"
         },
@@ -2091,7 +2091,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 21,
-          "holds": 3,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Terror%20Dan%20Simmons/page-1"
         },
@@ -2099,7 +2099,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 40,
+          "holds": 41,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Terror%20Dan%20Simmons/page-1"
         },
@@ -2196,8 +2196,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -2282,7 +2282,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 24,
-          "holds": 125,
+          "holds": 123,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Country%20People%20Daniel%20%20%20%20%20%20%20Mason/page-1"
         },
@@ -2290,7 +2290,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 37,
-          "holds": 51,
+          "holds": 43,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Country%20People%20Daniel%20%20%20%20%20%20%20Mason/page-1"
         },
@@ -2416,7 +2416,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 16,
-          "holds": 7,
+          "holds": 4,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Most%20Fun%20We%20Ever%20Had%20Claire%20Lombardo/page-1"
         },
@@ -2577,15 +2577,15 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 29,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Go%20Gentle%20Maria%20Semple/page-1"
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 28,
-          "holds": 2,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Go%20Gentle%20Maria%20Semple/page-1"
         },
@@ -2914,7 +2914,7 @@
           "available": true,
           "copies_available": 3,
           "copies_owned": 34,
-          "holds": 1,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Land%20in%20Winter%20Andrew%20%20Miller/page-1"
         },
@@ -2991,7 +2991,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 31,
-          "holds": 196,
+          "holds": 193,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Taipei%20Story%20R.F.%20Kuang/page-1"
         },
@@ -3217,7 +3217,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 4,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Vaster%20Wilds%20Lauren%20Groff/page-1"
         },
@@ -3233,7 +3233,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 3,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -3272,7 +3272,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 14,
+          "copies_available": 15,
           "copies_owned": 23,
           "holds": 0,
           "reason": "ok",
@@ -3508,10 +3508,10 @@
           "libby_url": null
         },
         "Montgomery County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 2,
-          "holds": 1,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Pale%20King%20David%20Foster%20Wallace/page-1"
         },
@@ -3801,7 +3801,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 2,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Eye%20of%20the%20Needle%20Ken%20Follett/page-1"
         },
@@ -3819,7 +3819,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Eye%20of%20the%20Needle%20Ken%20Follett/page-1"
         },
@@ -3863,7 +3863,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 28,
+          "holds": 29,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Way%20of%20Kings%20Brandon%20Sanderson/page-1"
         },
@@ -3889,7 +3889,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 12,
-          "holds": 16,
+          "holds": 17,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Way%20of%20Kings%20Brandon%20Sanderson/page-1"
         },
@@ -3931,7 +3931,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 8,
+          "holds": 9,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-We%20Have%20Always%20Lived%20in%20the%20Castle%20Shirley%20Jackson/page-1"
         },
@@ -4194,7 +4194,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 13,
-          "holds": 8,
+          "holds": 9,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Leviathan%20Wakes%20James%20S.%20A.%20Corey/page-1"
         },
@@ -4322,7 +4322,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 10,
+          "holds": 11,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Fingersmith%20Sarah%20Waters/page-1"
         },
@@ -4528,15 +4528,15 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 14,
+          "holds": 12,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-It%20Stephen%20King/page-1"
         },
         "Montgomery County Public Library": {
           "available": false,
           "copies_available": 0,
-          "copies_owned": 1,
-          "holds": 4,
+          "copies_owned": 4,
+          "holds": 18,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-It%20Stephen%20King/page-1"
         },
@@ -4730,8 +4730,8 @@
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Foster%20Claire%20Keegan/page-1"
         },
         "Montgomery County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 6,
           "holds": 1,
           "reason": "ok",
@@ -5049,7 +5049,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 24,
-          "holds": 22,
+          "holds": 23,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Slow%20Horses%20Mick%20Herron/page-1"
         },
@@ -5208,7 +5208,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -5249,7 +5249,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 30,
+          "holds": 32,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Assassin%27s%20Apprentice%20Robin%20Hobb/page-1"
         },
@@ -5264,14 +5264,14 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 58,
+          "holds": 57,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Assassin%27s%20Apprentice%20Robin%20Hobb/page-1"
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 43,
-          "copies_owned": 45,
+          "copies_available": 42,
+          "copies_owned": 44,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Assassin%27s%20Apprentice%20Robin%20Hobb/page-1"
@@ -5458,7 +5458,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 9,
+          "holds": 11,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Jurassic%20Park%20Michael%20Crichton/page-1"
         },
@@ -5523,8 +5523,8 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 15,
-          "copies_owned": 15,
+          "copies_available": 13,
+          "copies_owned": 13,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Lord%20of%20the%20Flies%20William%20Golding/page-1"
@@ -5543,7 +5543,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 6,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Lord%20of%20the%20Flies%20William%20Golding/page-1"
         },
@@ -5583,7 +5583,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 3,
+          "copies_available": 2,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -5598,8 +5598,8 @@
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Lolita%20Vladimir%20Nabokov/page-1"
         },
         "Alexandria Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -5609,7 +5609,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 3,
+          "copies_available": 2,
           "copies_owned": 6,
           "holds": 0,
           "reason": "ok",
@@ -5686,7 +5686,7 @@
     {
       "title": "Sunburn",
       "author": "Chloe Michelle Howarth",
-      "isbn": null,
+      "isbn": "9781685892128",
       "added_at": "2026-06-15T14:44:39.296982+00:00",
       "cover": "https://assets.hardcover.app/edition/30894957/42189b80b4fb14d998c0bb47101d6db0800f9695.jpeg",
       "description": "It's the early 1990s, and in the Irish village of Crossmore, Lucy feels out of place. Despite her fierce friendships, she's always felt this way, and the conventional path of marriage and motherhood doesn't appeal to her at all. Not even with handsome and doting Martin, her closest childhood friend.  Lucy begins to make sense of herself during a long hot summer, when a spark with her school friend Susannah escalates to an all-consuming infatuation, and, very quickly, to a desperate and devastating love.  Fearful of rejection from her small and conservative community, Lucy begins living a double life, hiding the most honest parts of herself in stolen moments with Susannah.  But with the end of school and the opportunity to leave Crossmore looming, Lucy must choose between two places, two people and two futures, each as terrifying as the other. Neither will be easy, but only one will offer her happiness.",
@@ -5698,27 +5698,27 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Sunburn%20Chloe%20Michelle%20Howarth/page-1"
         },
         "Montgomery County Public Library": {
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 35,
+          "holds": 34,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Sunburn%20Chloe%20Michelle%20Howarth/page-1"
         },
         "Alexandria Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Sunburn%20Chloe%20Michelle%20Howarth/page-1"
         }
       },
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Sunburn%20Chloe%20Michelle%20Howarth/page-1"
         },
         "Montgomery County Public Library": {
@@ -5728,7 +5728,7 @@
         },
         "Alexandria Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Sunburn%20Chloe%20Michelle%20Howarth/page-1"
         }
       }
@@ -5773,7 +5773,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 34,
+          "copies_available": 33,
           "copies_owned": 38,
           "holds": 0,
           "reason": "ok",
@@ -5781,7 +5781,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 32,
+          "copies_available": 31,
           "copies_owned": 35,
           "holds": 0,
           "reason": "ok",
@@ -5914,8 +5914,8 @@
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Electric%20Kool-Aid%20Acid%20Test%20Tom%20Wolfe/page-1"
         },
         "Montgomery County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -5973,7 +5973,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 21,
+          "holds": 22,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-A%20Visit%20from%20the%20Goon%20Squad%20Jennifer%20Egan/page-1"
         },
@@ -5999,7 +5999,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 16,
+          "holds": 15,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-A%20Visit%20from%20the%20Goon%20Squad%20Jennifer%20Egan/page-1"
         },
@@ -6046,8 +6046,8 @@
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Fall%20of%20Giants%20Ken%20Follett/page-1"
         },
         "Alexandria Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -6072,8 +6072,8 @@
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Fall%20of%20Giants%20Ken%20Follett/page-1"
         },
         "Alexandria Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -6157,14 +6157,14 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 10,
-          "holds": 70,
+          "holds": 69,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Poisonwood%20Bible%20Barbara%20Kingsolver/page-1"
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 58,
-          "copies_owned": 59,
+          "copies_available": 56,
+          "copies_owned": 57,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Poisonwood%20Bible%20Barbara%20Kingsolver/page-1"
@@ -6330,7 +6330,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 31,
+          "holds": 32,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-North%20Woods%20Daniel%20%20%20%20%20%20%20Mason/page-1"
         }
@@ -6348,7 +6348,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 11,
-          "holds": 59,
+          "holds": 61,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-North%20Woods%20Daniel%20%20%20%20%20%20%20Mason/page-1"
         },
@@ -6442,7 +6442,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Emperor%20of%20All%20Maladies%3A%20A%20Biography%20of%20Cancer%20Siddhartha%20Mukherjee/page-1"
         },
@@ -6457,7 +6457,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 13,
+          "holds": 14,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Emperor%20of%20All%20Maladies%3A%20A%20Biography%20of%20Cancer%20Siddhartha%20Mukherjee/page-1"
         },
@@ -6465,7 +6465,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 2,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Emperor%20of%20All%20Maladies%3A%20A%20Biography%20of%20Cancer%20Siddhartha%20Mukherjee/page-1"
         },
@@ -6497,7 +6497,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -6692,7 +6692,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -6984,8 +6984,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -7208,7 +7208,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 3,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Starling%20House%20Alix%20E.%20Harrow/page-1"
         }
@@ -7216,7 +7216,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 24,
           "holds": 1,
           "reason": "ok",
@@ -7302,7 +7302,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 12,
-          "holds": 35,
+          "holds": 36,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Bell%20Jar%20Sylvia%20Plath/page-1"
         },
@@ -7310,7 +7310,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 6,
+          "holds": 7,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Bell%20Jar%20Sylvia%20Plath/page-1"
         },
@@ -7632,7 +7632,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 8,
+          "holds": 9,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Terms%20of%20Endearment%20Larry%20McMurtry/page-1"
         },
@@ -7647,7 +7647,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 34,
+          "holds": 35,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Terms%20of%20Endearment%20Larry%20McMurtry/page-1"
         },
@@ -8039,7 +8039,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 6,
           "holds": 1,
           "reason": "ok",
@@ -8157,7 +8157,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 20,
+          "holds": 19,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Starter%20Villain%20John%20Scalzi/page-1"
         },
@@ -8375,7 +8375,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 2,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Titanium%20Noir%20Nick%20Harkaway/page-1"
         },
@@ -8428,7 +8428,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 63,
+          "holds": 62,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Bee%20Sting%20Paul%20Murray/page-1"
         },
@@ -8436,7 +8436,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 41,
+          "holds": 40,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Bee%20Sting%20Paul%20Murray/page-1"
         },
@@ -8487,7 +8487,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Nothing%20to%20Envy%3A%20Ordinary%20Lives%20in%20North%20Korea%20Barbara%20Demick/page-1"
         },
@@ -8513,7 +8513,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 3,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Nothing%20to%20Envy%3A%20Ordinary%20Lives%20in%20North%20Korea%20Barbara%20Demick/page-1"
         },
@@ -8903,7 +8903,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 4,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Sisters%20of%20the%20Lost%20Nation%20Nick%20Medina/page-1"
         },
@@ -9129,7 +9129,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Master%20Slave%20Husband%20Wife%20Ilyon%20Woo/page-1"
         },
@@ -9280,8 +9280,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -9710,7 +9710,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Parable%20of%20the%20Talents%20Octavia%20E.%20Butler/page-1"
         },
@@ -9728,7 +9728,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 4,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Parable%20of%20the%20Talents%20Octavia%20E.%20Butler/page-1"
         },
@@ -10046,8 +10046,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -10278,7 +10278,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 8,
+          "holds": 9,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Indifferent%20Stars%20Above%3A%20The%20Harrowing%20Saga%20of%20a%20Donner%20Party%20Bride%20Daniel%20James%20Brown/page-1"
         },
@@ -10339,7 +10339,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 0,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Demon%20Copperhead%20Barbara%20Kingsolver/page-1"
         },
@@ -10357,15 +10357,15 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 75,
-          "holds": 19,
+          "holds": 14,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Demon%20Copperhead%20Barbara%20Kingsolver/page-1"
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 10,
+          "copies_available": 7,
           "copies_owned": 162,
-          "holds": 1,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Demon%20Copperhead%20Barbara%20Kingsolver/page-1"
         },
@@ -10780,7 +10780,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 2,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Stay%20True%20Hua%20Hsu/page-1"
         },
@@ -10876,9 +10876,9 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 7,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Mountain%20in%20the%20Sea%20Ray%20Nayler/page-1"
         },
@@ -11131,7 +11131,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 12,
-          "holds": 2,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Yellowface%20R.F.%20Kuang/page-1"
         },
@@ -11157,13 +11157,13 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 12,
-          "holds": 1,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Yellowface%20R.F.%20Kuang/page-1"
         },
         "Montgomery County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 12,
           "holds": 0,
           "reason": "ok",
@@ -11267,7 +11267,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 4,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Last%20Housewife%20Ashley%20Winstead/page-1"
         },
@@ -11785,7 +11785,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-David%20Copperfield%20Charles%20Dickens/page-1"
         }
@@ -11834,10 +11834,10 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 8,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Our%20Wives%20Under%20the%20Sea%20Julia%20Armfield/page-1"
         },
@@ -11935,7 +11935,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 46,
-          "holds": 52,
+          "holds": 50,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Small%20Things%20Like%20These%20Claire%20Keegan/page-1"
         },
@@ -11961,7 +11961,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 12,
-          "holds": 87,
+          "holds": 88,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Small%20Things%20Like%20These%20Claire%20Keegan/page-1"
         },
@@ -12184,7 +12184,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 5,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Island%20Adrian%20McKinty/page-1"
         },
@@ -12398,7 +12398,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -12478,7 +12478,7 @@
     {
       "title": "\u0421\u043a\u0430\u043b\u0430 \u0436\u043d\u0435\u0446\u0430",
       "author": "\u0421\u0430\u0440\u0430 \u041f\u0438\u0440\u0441",
-      "isbn": "9780593489420",
+      "isbn": "9785041707903",
       "added_at": "2026-06-15T14:44:29.049725+00:00",
       "cover": "https://assets.hardcover.app/edition/30455761/12855445-L.jpg",
       "description": "They couldn\u2019t wait to stay here.  An idyllic wellness retreat has opened on an island off the English coast, promising rest and relaxation\u2014but the island itself, known locally as Reaper\u2019s Rock, has a dark past. Once the playground of a serial killer, it\u2019s rumored to be cursed.  But now they can\u2019t leave.  A young woman is found dead below the yoga pavilion in what seems to be a tragic fall. But Detective Elin Warner soon learns the victim wasn\u2019t a guest\u2014she wasn\u2019t meant to be on the island at all.  And they would do anything to escape.  The longer Elin stays, the more secrets she uncovers. And when someone else drowns in a diving incident, Elin begins to suspect that there\u2019s nothing accidental about these deaths. But why would someone target the guests at this luxury resort? Elin must find the killer\u2014before the island\u2019s history starts to repeat itself.  Most came to recharge and refresh. But someone\u2019s here for revenge.",
@@ -12686,7 +12686,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 6,
+          "copies_available": 5,
           "copies_owned": 7,
           "holds": 0,
           "reason": "ok",
@@ -12781,8 +12781,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -13058,7 +13058,7 @@
     {
       "title": "The Sanatorium",
       "author": "Sarah  Pearse",
-      "isbn": "9781867547198",
+      "isbn": "9780552177313",
       "added_at": "2026-06-15T14:44:28.483195+00:00",
       "cover": "https://assets.hardcover.app/external_data/4282961/5b279ac757fb4ac1adeb31d60388b4e2f6ea2e89.jpeg",
       "description": "Half hidden by forest and overshadowed by threatening peaks, Le Sommet has always been a sinister place. Long plagued by troubling rumors, the former abandoned sanatorium has since been renovated into a five-star minimalist hotel.  An imposing, isolated getaway spot high up in the Swiss Alps is the last place Elin Warner wants to be. But Elin's taken time off from her job as a detective, so when her estranged brother, Isaac, and his fianc\u00e9e, Laure, invite her to celebrate their engagement at the hotel, Elin really has no reason not to accept.  Arriving in the midst of a threatening storm, Elin immediately feels on edge--there's something about the hotel that makes her nervous. And when they wake the following morning to discover Laure is missing, Elin must trust her instincts if they hope to find her. With the storm closing off all access to the hotel, the longer Laure stays missing, the more the remaining guests start to panic.  Elin is under pressure to find Laure, but no one has realized yet that another woman has gone missing. And she's the only one who could have warned them just how much danger they are all in...",
@@ -13072,7 +13072,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 11,
-          "holds": 3,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Sanatorium%20Sarah%20%20Pearse/page-1"
         },
@@ -13123,7 +13123,7 @@
     {
       "title": "The Anomaly",
       "author": "Adriana Hunter",
-      "isbn": "9781405950800",
+      "isbn": "9781635421699",
       "added_at": "2026-06-15T14:44:28.368477+00:00",
       "cover": "https://assets.hardcover.app/edition/30394805/b1ad65007dd8ed99482cc748d959ec30c24afd88.jpeg",
       "description": "Who would we be if we had made different choices? Told that secret, left that relationship, written that book? We all wonder\u2014the passengers of Air France 006 will find out.  In their own way, they were all living double lives when they boarded the plane:      Blake, a respectable family man who works as a contract killer.      Slimboy, a Nigerian pop star who uses his womanizing image to hide that he\u2019s gay.      Joanna, a Black American lawyer pressured to play the good old boys\u2019 game to succeed with her Big Pharma client.      Victor Miesel, a critically acclaimed yet largely obscure writer suddenly on the precipice of global fame.     About to start their descent to JFK, they hit a shockingly violent patch of turbulence, emerging on the other side to a reality both perfectly familiar and utterly strange. As it charts the fallout of this logic-defying event, The Anomaly takes us on a journey from Lagos and Mumbai to the White House and a top-secret hangar.     In Herv\u00e9 Le Tellier\u2019s most ambitious work yet, high literature follows the lead of a bingeable Netflix series, drawing on the best of genre fiction from \u201cchick lit\u201d to mystery, while also playfully critiquing their hallmarks. An ingenious, timely variation on the doppelg\u00e4nger theme, it taps into the parts of ourselves that elude us most.",
@@ -13262,7 +13262,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 38,
+          "holds": 37,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Cloud%20Cuckoo%20Land%20Anthony%20Doerr/page-1"
         },
@@ -13441,7 +13441,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 11,
-          "holds": 26,
+          "holds": 25,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Cackle%20Rachel%20Harrison/page-1"
         },
@@ -13513,7 +13513,7 @@
     {
       "title": "Falling",
       "author": "T.J. Newman",
-      "isbn": "9781982177904",
+      "isbn": "9781398507258",
       "added_at": "2026-06-15T14:44:27.862412+00:00",
       "cover": "https://assets.hardcover.app/external_data/38957957/a768ab781911d6f83971b61c50d70ffdfaf4e453.jpeg",
       "description": "Thirty minutes before a flight to New York, the family of the pilot is kidnapped and in order for them to live, all 143 passengers onboard must die in the first novel by a former flight attendant.",
@@ -13523,9 +13523,9 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
-          "copies_owned": 1,
+          "available": false,
+          "copies_available": 0,
+          "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Falling%20T.J.%20Newman/page-1"
@@ -13550,13 +13550,19 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": false,
-          "reason": "not_in_catalog",
-          "libby_url": null
+          "copies_available": 0,
+          "copies_owned": 2,
+          "holds": 1,
+          "reason": "ok",
+          "libby_url": "https://libbyapp.com/library/fairfax/search/query-Falling%20T.J.%20Newman/page-1"
         },
         "Montgomery County Public Library": {
           "available": false,
-          "reason": "not_in_catalog",
-          "libby_url": null
+          "copies_available": 0,
+          "copies_owned": 1,
+          "holds": 2,
+          "reason": "ok",
+          "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Falling%20T.J.%20Newman/page-1"
         },
         "Alexandria Public Library": {
           "available": false,
@@ -13608,8 +13614,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -13619,7 +13625,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 3,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Bewilderment%20Richard%20Powers/page-1"
         },
@@ -13740,7 +13746,7 @@
     {
       "title": "Columbine",
       "author": "Dave Cullen",
-      "isbn": "9780446546928",
+      "isbn": "9781906964146",
       "added_at": "2026-06-15T14:44:27.637575+00:00",
       "cover": "https://assets.hardcover.app/editions/6441439/c36aaa7a-58ba-4d04-9349-78291434f350.jpg",
       "description": "On April 20, 1999, two boys left an indelible stamp on the American psyche. Their goal was simple: to blow up their school, Oklahoma-City style, and to leave \"a lasting impression on the world.\" Their bombs failed, but the ensuing shooting defined a new era of school violence-irrevocably branding every subsequent shooting \"another Columbine.\" When we think of Columbine, we think of the Trench Coat Mafia; we think of Cassie Bernall, the girl we thought professed her faith before she was shot; and we think of the boy pulling himself out of a school window -- the whole world was watching him. Now, in a riveting piece of journalism nearly ten years in the making, comes the story none of us knew. In this revelatory book, Dave Cullen has delivered a profile of teenage killers that goes to the heart of psychopathology. He lays bare the callous brutality of mastermind Eric Harris, and the quavering, suicidal Dylan Klebold, who went to prom three days earlier and obsessed about love in his journal.  The result is an astonishing account of two good students with lots of friends, who came to stockpile a basement cache of weapons, to record their raging hatred, and to manipulate every adult who got in their way. They left signs everywhere, described by Cullen with a keen investigative eye and psychological acumen. Drawing on hundreds of interviews, thousands of pages of police files, FBI psychologists, and the boy's tapes and diaries, he gives the first complete account of the Columbine tragedy. In the tradition of HELTER SKELTER and IN COLD BLOOD, COLUMBINE is destined to be a classic. A close-up portrait of hatred, a community rendered helpless, and the police blunders and cover-ups, it is a compelling and utterly human portrait of two killers-an unforgettable cautionary tale for our times.",
@@ -13763,7 +13769,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Columbine%20Dave%20Cullen/page-1"
         },
@@ -13778,7 +13784,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 13,
+          "holds": 12,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Columbine%20Dave%20Cullen/page-1"
         },
@@ -13786,7 +13792,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 8,
+          "holds": 7,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Columbine%20Dave%20Cullen/page-1"
         },
@@ -13877,7 +13883,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 18,
-          "holds": 122,
+          "holds": 123,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Trees%20Percival%20Everett/page-1"
         },
@@ -14288,7 +14294,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-My%20Phantoms%20Gwendoline%20Riley/page-1"
         },
@@ -14379,7 +14385,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-How%20the%20Word%20Is%20Passed%3A%20A%20Reckoning%20with%20the%20History%20of%20Slavery%20Across%20America%20Clint%20%20%20Smith/page-1"
         },
@@ -14394,7 +14400,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 3,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-How%20the%20Word%20Is%20Passed%3A%20A%20Reckoning%20with%20the%20History%20of%20Slavery%20Across%20America%20Clint%20%20%20Smith/page-1"
         },
@@ -14402,7 +14408,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 5,
+          "holds": 4,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-How%20the%20Word%20Is%20Passed%3A%20A%20Reckoning%20with%20the%20History%20of%20Slavery%20Across%20America%20Clint%20%20%20Smith/page-1"
         },
@@ -14545,7 +14551,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 33,
+          "holds": 34,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Gardens%20of%20the%20Moon%20Steven%20Erikson/page-1"
         },
@@ -14553,7 +14559,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 19,
+          "holds": 20,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Gardens%20of%20the%20Moon%20Steven%20Erikson/page-1"
         },
@@ -14584,7 +14590,7 @@
     {
       "title": "The Physics of Climate Change",
       "author": "Lawrence M. Krauss",
-      "isbn": "9781800244795",
+      "isbn": "9781642938173",
       "added_at": "2026-06-15T14:44:26.487539+00:00",
       "cover": "https://assets.hardcover.app/external_data/4919666/6253bd1b39d048de768543791b5fdd16fc9e2ca1.jpeg",
       "description": "\u201cBrilliant and fundamental, this is the necessary book about our prime global emergency. Here you\u2019ll find the facts, the processes, the physics of our complex and changing climate, but delivered with eloquence and urgency. Lawrence Krauss writes with a clarity that transcends mere politics. Prose and poetry were never better bedfellows.\u201d \u2014Ian McEwan, Booker Prize-winning author of Solar and Machines Like Me \"The ideal book for understanding the science of global warming..at once elegant, rigorous, and timely.\" \u2014 Elizabeth Kolbert, Pulitzer Prizewinning author of The Sixth Extinction \u201cA brief, brilliant, and charming summary of what physicists know about climate change and how they learned it.\u201d \u2014Sheldon Glashow, Nobel Laureate in Physics, Metcalf Distinguished Professor Emeritus, Boston University \u201cThe distinguished scientist Lawrence Krauss turns his penetrating gaze on the most pressing existential threat facing our world: climate change. It is brimming with information lucidly analysed. Such hope as there is lies in science, and a physicist of Dr. Krauss\u2019s imaginative versatility is unusually qualified to offer it.\u201d \u2014Richard Dawkins, author of The Blind Watchmaker and Science in the Soul \u201cLucid and gripping, this study of the most severe challenge humans have ever faced leads the reader from the basic physics of climate change to recognition of the damage that humans have already caused and on to the prospects that lie ahead if we do not change course soon.\u201d \u2014Noam Chomsky, Laureate Professor, University of Arizona, author of Internationalism or Extinction? \u201cLawrence Krauss tells the story of climate change with erudition, urgency, and passion. It is our great good luck that one of our most brilliant scientists is also such a gifted writer. This book will change the way we think about the future.\u201d \u2014Jennifer Finney Boylan, author of Good Boy and She\u2019s Not There \u201cEverything on climate change that I\u2019ve seen is either dumbed down and bossy or written for other climate scientists. I\u2019ve been looking for a book that can let me, a layperson, understand the science. This book does just what I was looking for. It is important.\u201d \u2014Penn Jillette, Magician, author of Presto! and God, No! \u201cThe renowned physicist Lawrence Krauss makes the science behind one of the most important issues of our time accessible to all.\u201d \u2014Richard C. J. Somerville, Distinguished Professor Emeritus, Scripps Institution of Oceanography, University of California, San Diego \u201cLawrence Krauss is a fine physicist, a talented writer, and a scientist deeply engaged with public affairs. His book deserves wide readership. The book\u2019s eloquent exposition of the science and the threats should enlighten all readers and motivate them to an urgent concern about our planet\u2019s future.\u201d \u2014Lord Martin Rees, Astronomer Royal, former president of the Royal Society, author of On the Future: Prospects for Humanity",
@@ -15243,7 +15249,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 13,
+          "holds": 14,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Employees%20Olga%20Ravn/page-1"
         },
@@ -15725,7 +15731,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 8,
-          "holds": 27,
+          "holds": 28,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Pearl%20John%20Steinbeck/page-1"
         },
@@ -16160,15 +16166,15 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 11,
-          "holds": 3,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Searcher%20Tana%20French/page-1"
         },
         "Montgomery County Public Library": {
           "available": false,
           "copies_available": 0,
-          "copies_owned": 3,
-          "holds": 10,
+          "copies_owned": 11,
+          "holds": 22,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Searcher%20Tana%20French/page-1"
         },
@@ -16194,7 +16200,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 44,
+          "holds": 43,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Searcher%20Tana%20French/page-1"
         },
@@ -16329,8 +16335,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 4,
           "holds": 0,
           "reason": "ok",
@@ -16541,7 +16547,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 6,
+          "copies_available": 5,
           "copies_owned": 13,
           "holds": 0,
           "reason": "ok",
@@ -16622,7 +16628,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 21,
+          "holds": 22,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Only%20Good%20Indians%20Stephen%20Graham%20Jones/page-1"
         },
@@ -16630,7 +16636,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 19,
+          "holds": 17,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Only%20Good%20Indians%20Stephen%20Graham%20Jones/page-1"
         },
@@ -16648,7 +16654,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 10,
-          "holds": 60,
+          "holds": 59,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Only%20Good%20Indians%20Stephen%20Graham%20Jones/page-1"
         },
@@ -16656,7 +16662,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 34,
+          "holds": 35,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Only%20Good%20Indians%20Stephen%20Graham%20Jones/page-1"
         },
@@ -16913,8 +16919,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 12,
           "holds": 0,
           "reason": "ok",
@@ -17103,7 +17109,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 23,
-          "holds": 201,
+          "holds": 199,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-A%20Deadly%20Education%20Naomi%20Novik/page-1"
         },
@@ -17111,7 +17117,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 23,
-          "holds": 32,
+          "holds": 33,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-A%20Deadly%20Education%20Naomi%20Novik/page-1"
         },
@@ -17127,7 +17133,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -17550,7 +17556,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 13,
-          "holds": 32,
+          "holds": 31,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Invisible%20Life%20of%20Addie%20LaRue%20V.%20E.%20Schwab/page-1"
         },
@@ -17558,7 +17564,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 14,
-          "holds": 16,
+          "holds": 15,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Invisible%20Life%20of%20Addie%20LaRue%20V.%20E.%20Schwab/page-1"
         },
@@ -17641,8 +17647,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 14,
           "holds": 0,
           "reason": "ok",
@@ -17816,7 +17822,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 23,
           "holds": 1,
           "reason": "ok",
@@ -19034,7 +19040,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 10,
-          "holds": 11,
+          "holds": 12,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Zodiac%20Academy%3A%20The%20Awakening%20Caroline%20Peckham/page-1"
         },
@@ -19076,7 +19082,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 12,
+          "holds": 13,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-For%20Whom%20the%20Bell%20Tolls%20Ernest%20Hemingway/page-1"
         },
@@ -19099,7 +19105,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 43,
+          "holds": 41,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-For%20Whom%20the%20Bell%20Tolls%20Ernest%20Hemingway/page-1"
         },
@@ -19171,7 +19177,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Great%20Believers%20Rebecca%20Makkai/page-1"
         },
@@ -19236,7 +19242,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 4,
+          "copies_available": 5,
           "copies_owned": 20,
           "holds": 0,
           "reason": "ok",
@@ -19771,15 +19777,15 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 29,
-          "holds": 86,
+          "holds": 85,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Hamnet%20Maggie%20O%27Farrell/page-1"
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 17,
-          "copies_owned": 46,
-          "holds": 0,
+          "copies_available": 15,
+          "copies_owned": 44,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Hamnet%20Maggie%20O%27Farrell/page-1"
         },
@@ -19803,16 +19809,16 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 41,
-          "copies_owned": 42,
+          "copies_available": 37,
+          "copies_owned": 38,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Hamnet%20Maggie%20O%27Farrell/page-1"
         },
         "Alexandria Public Library": {
           "available": true,
-          "copies_available": 63,
-          "copies_owned": 64,
+          "copies_available": 61,
+          "copies_owned": 62,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Hamnet%20Maggie%20O%27Farrell/page-1"
@@ -19970,7 +19976,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 6,
+          "copies_available": 7,
           "copies_owned": 29,
           "holds": 0,
           "reason": "ok",
@@ -20057,8 +20063,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -20500,7 +20506,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 11,
           "holds": 0,
           "reason": "ok",
@@ -20526,7 +20532,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -20536,7 +20542,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 4,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Testaments%20Margaret%20Atwood/page-1"
         },
@@ -20881,7 +20887,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 6,
+          "holds": 7,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-On%20Earth%20We%27re%20Briefly%20Gorgeous%20Ocean%20Vuong/page-1"
         },
@@ -20907,7 +20913,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 16,
-          "holds": 2,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-On%20Earth%20We%27re%20Briefly%20Gorgeous%20Ocean%20Vuong/page-1"
         },
@@ -20995,7 +21001,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 4,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Underland%3A%20A%20Deep%20Time%20Journey%20Robert%20Macfarlane/page-1"
         },
@@ -21482,7 +21488,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 6,
+          "holds": 7,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-King%20Leopold%27s%20Ghost%20Adam%20Hochschild/page-1"
         },
@@ -21668,7 +21674,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 2,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Normal%20People%20Sally%20Rooney/page-1"
         }
@@ -21686,7 +21692,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 24,
-          "holds": 1,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Normal%20People%20Sally%20Rooney/page-1"
         },
@@ -21719,7 +21725,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 33,
+          "holds": 32,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-A%20Psalm%20for%20the%20Wild-Built%20Becky%20Chambers/page-1"
         },
@@ -21745,7 +21751,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 8,
-          "holds": 18,
+          "holds": 17,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-A%20Psalm%20for%20the%20Wild-Built%20Becky%20Chambers/page-1"
         },
@@ -21896,7 +21902,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 13,
-          "holds": 19,
+          "holds": 20,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Giovanni%27s%20Room%20James%20Baldwin/page-1"
         },
@@ -21904,7 +21910,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 27,
+          "holds": 28,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Giovanni%27s%20Room%20James%20Baldwin/page-1"
         },
@@ -21927,7 +21933,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 11,
+          "holds": 10,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Giovanni%27s%20Room%20James%20Baldwin/page-1"
         },
@@ -21972,7 +21978,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 36,
+          "copies_available": 35,
           "copies_owned": 45,
           "holds": 0,
           "reason": "ok",
@@ -22078,7 +22084,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 6,
+          "holds": 7,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Digital%20Minimalism%3A%20Choosing%20a%20Focused%20Life%20in%20a%20Noisy%20World%20Cal%20Newport/page-1"
         },
@@ -22240,7 +22246,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 15,
-          "holds": 26,
+          "holds": 27,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-How%20to%20Hide%20an%20Empire%3A%20A%20History%20of%20the%20Greater%20United%20States%20Daniel%20Immerwahr/page-1"
         },
@@ -22640,7 +22646,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 5,
+          "copies_available": 4,
           "copies_owned": 11,
           "holds": 0,
           "reason": "ok",
@@ -22854,7 +22860,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 48,
+          "copies_available": 49,
           "copies_owned": 63,
           "holds": 0,
           "reason": "ok",
@@ -22904,7 +22910,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 8,
-          "holds": 53,
+          "holds": 51,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-My%20Sister%2C%20the%20Serial%20Killer%20Oyinkan%20Braithwaite/page-1"
         },
@@ -22927,7 +22933,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 8,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-My%20Sister%2C%20the%20Serial%20Killer%20Oyinkan%20Braithwaite/page-1"
         },
@@ -23032,7 +23038,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 32,
+          "holds": 31,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Midnight%20in%20the%20Garden%20of%20Good%20and%20Evil%20John%20Berendt/page-1"
         },
@@ -23277,7 +23283,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 24,
+          "holds": 23,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Corrections%20Jonathan%20Franzen/page-1"
         },
@@ -23303,7 +23309,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 21,
+          "holds": 20,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Corrections%20Jonathan%20Franzen/page-1"
         },
@@ -23342,7 +23348,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Things%20Fall%20Apart%20Chinua%20Achebe/page-1"
         },
@@ -23515,8 +23521,8 @@
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-White%20Teeth%20Zadie%20Smith/page-1"
         },
         "Montgomery County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 5,
           "holds": 2,
           "reason": "ok",
@@ -23681,7 +23687,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 7,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Where%20the%20Crawdads%20Sing%20Delia%20Owens/page-1"
         },
@@ -23697,7 +23703,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 36,
+          "copies_available": 35,
           "copies_owned": 79,
           "holds": 0,
           "reason": "ok",
@@ -23705,7 +23711,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 35,
+          "copies_available": 38,
           "copies_owned": 54,
           "holds": 0,
           "reason": "ok",
@@ -23738,8 +23744,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 6,
           "holds": 0,
           "reason": "ok",
@@ -23772,8 +23778,8 @@
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Their%20Eyes%20Were%20Watching%20God%20Zora%20Neale%20Hurston/page-1"
         },
         "Montgomery County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -24081,13 +24087,13 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 34,
-          "holds": 4,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%207%201/2%20Deaths%20of%20Evelyn%20Hardcastle%20Stuart%20Turton/page-1"
         },
         "Montgomery County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 14,
           "holds": 0,
           "reason": "ok",
@@ -24097,17 +24103,17 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-The%207%201/2%20Deaths%20of%20Evelyn%20Hardcastle%20Stuart%20Turton/page-1"
         }
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 19,
-          "holds": 4,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%207%201/2%20Deaths%20of%20Evelyn%20Hardcastle%20Stuart%20Turton/page-1"
         },
@@ -24518,7 +24524,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 17,
-          "holds": 7,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-My%20Brilliant%20Friend%20Ann%20Goldstein/page-1"
         },
@@ -24821,8 +24827,8 @@
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Leonardo%20da%20Vinci%20Walter%20Isaacson/page-1"
         },
         "Montgomery County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 4,
           "holds": 0,
           "reason": "ok",
@@ -24943,7 +24949,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 4,
           "holds": 0,
           "reason": "ok",
@@ -25183,7 +25189,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 16,
+          "holds": 17,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Pachinko%20Min%20Jin%20Lee/page-1"
         }
@@ -25340,7 +25346,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 8,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Shantaram%20Gregory%20David%20Roberts/page-1"
         },
@@ -25396,7 +25402,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 4,
           "holds": 0,
           "reason": "ok",
@@ -25821,7 +25827,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 6,
           "holds": 0,
           "reason": "ok",
@@ -25931,17 +25937,17 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 3,
+          "copies_available": 4,
           "copies_owned": 8,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Priestdaddy%20Patricia%20Lockwood/page-1"
         },
         "Montgomery County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 6,
-          "holds": 1,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Priestdaddy%20Patricia%20Lockwood/page-1"
         },
@@ -26331,7 +26337,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 43,
+          "copies_available": 45,
           "copies_owned": 64,
           "holds": 0,
           "reason": "ok",
@@ -26593,7 +26599,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 1,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Nutshell%20Ian%20McEwan/page-1"
         },
@@ -26622,7 +26628,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 3,
           "copies_owned": 35,
           "holds": 0,
           "reason": "ok",
@@ -26630,15 +26636,15 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 4,
+          "copies_available": 5,
           "copies_owned": 31,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Lincoln%20in%20the%20Bardo%20George%20Saunders/page-1"
         },
         "Alexandria Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 5,
           "holds": 0,
           "reason": "ok",
@@ -26647,8 +26653,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 2,
           "copies_owned": 23,
           "holds": 0,
           "reason": "ok",
@@ -27745,7 +27751,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 5,
+          "holds": 4,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Homegoing%20Yaa%20Gyasi/page-1"
         },
@@ -27974,8 +27980,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 2,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 34,
           "holds": 2,
           "reason": "ok",
@@ -27985,7 +27991,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 6,
+          "holds": 7,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-To%20Kill%20A%20Mockingbird%20Harper%20Lee/page-1"
         },
@@ -28359,7 +28365,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 5,
+          "copies_available": 4,
           "copies_owned": 11,
           "holds": 0,
           "reason": "ok",
@@ -28367,7 +28373,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 3,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -28676,7 +28682,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 3,
+          "holds": 4,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Eye%20of%20the%20World%20Robert%20Jordan/page-1"
         },
@@ -28971,7 +28977,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 18,
-          "holds": 2,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Dark%20Forest%20Cixin%20Liu/page-1"
         },
@@ -29190,7 +29196,7 @@
     {
       "title": "How Not to Die: Discover the Foods Scientifically Proven to Prevent and Reverse Disease",
       "author": "Ita Ankori\u0146a",
-      "isbn": null,
+      "isbn": "9789522605429",
       "added_at": "2026-06-15T14:44:07.301354+00:00",
       "cover": "https://assets.hardcover.app/edition/30400422/b3ecb6db47d58946fb994377b4878388a3085aa7.jpeg",
       "description": "From the physician behind the wildly popular website NutritionFacts.org, How Not to Die reveals the groundbreaking scientific evidence behind the only diet that can prevent and reverse many of the causes of disease-related death. The simple truth is that most doctors are good at treating acute illnesses but bad at preventing chronic disease. The 15 leading causes of premature death -- illnesses such as heart disease, cancer, diabetes, Parkinson's, high blood pressure, and others -- claim the lives of 1.6 million Americans annually. This doesn't have to be the case. By following Dr. Greger's advice, all of it backed up by strong scientific evidence, you will learn which foods to eat and which lifestyle changes to make to help prevent or fight these diseases and to live longer. In addition to showing what to eat to help treat the top 15 causes of death, How Not to Die includes Dr. Greger's Daily Dozen, a checklist of the foods and activities we should try to incorporate into our daily routines. Full of practical, actionable advice and surprising, cutting-edge nutritional science, these doctor's orders are just what we need to live longer, healthier lives. - Jacket flap.",
@@ -29201,34 +29207,34 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-How%20Not%20to%20Die%3A%20Discover%20the%20Foods%20Scientifically%20Proven%20to%20Prevent%20and%20Reverse%20Disease%20Ita%20Ankori%C5%86a/page-1"
         },
         "Montgomery County Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-How%20Not%20to%20Die%3A%20Discover%20the%20Foods%20Scientifically%20Proven%20to%20Prevent%20and%20Reverse%20Disease%20Ita%20Ankori%C5%86a/page-1"
         },
         "Alexandria Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-How%20Not%20to%20Die%3A%20Discover%20the%20Foods%20Scientifically%20Proven%20to%20Prevent%20and%20Reverse%20Disease%20Ita%20Ankori%C5%86a/page-1"
         }
       },
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-How%20Not%20to%20Die%3A%20Discover%20the%20Foods%20Scientifically%20Proven%20to%20Prevent%20and%20Reverse%20Disease%20Ita%20Ankori%C5%86a/page-1"
         },
         "Montgomery County Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-How%20Not%20to%20Die%3A%20Discover%20the%20Foods%20Scientifically%20Proven%20to%20Prevent%20and%20Reverse%20Disease%20Ita%20Ankori%C5%86a/page-1"
         },
         "Alexandria Public Library": {
           "available": false,
-          "reason": "no_isbn",
+          "reason": "not_in_catalog",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-How%20Not%20to%20Die%3A%20Discover%20the%20Foods%20Scientifically%20Proven%20to%20Prevent%20and%20Reverse%20Disease%20Ita%20Ankori%C5%86a/page-1"
         }
       }
@@ -29302,7 +29308,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 24,
-          "holds": 256,
+          "holds": 257,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Lonesome%20Dove%20Larry%20McMurtry/page-1"
         },
@@ -29325,7 +29331,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 44,
-          "holds": 415,
+          "holds": 417,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Lonesome%20Dove%20Larry%20McMurtry/page-1"
         },
@@ -29333,7 +29339,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 37,
-          "holds": 226,
+          "holds": 227,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Lonesome%20Dove%20Larry%20McMurtry/page-1"
         },
@@ -29507,7 +29513,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 10,
-          "holds": 2,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Vegetarian%20Han%20Kang/page-1"
         },
@@ -29515,7 +29521,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 8,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Vegetarian%20Han%20Kang/page-1"
         },
@@ -29594,7 +29600,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 1,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Girl%20with%20Seven%20Names%3A%20A%20North%20Korean%20Defector%E2%80%99s%20Story%20Hyeonseo%20Lee/page-1"
         },
@@ -29978,7 +29984,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 50,
-          "holds": 907,
+          "holds": 904,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-American%20Hagwon%20Min%20Jin%20Lee/page-1"
         },
@@ -29986,7 +29992,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 128,
-          "holds": 1012,
+          "holds": 1008,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-American%20Hagwon%20Min%20Jin%20Lee/page-1"
         },
@@ -29994,7 +30000,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 154,
+          "holds": 157,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-American%20Hagwon%20Min%20Jin%20Lee/page-1"
         }
@@ -30004,7 +30010,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 70,
-          "holds": 776,
+          "holds": 780,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-American%20Hagwon%20Min%20Jin%20Lee/page-1"
         },
@@ -30012,7 +30018,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 90,
-          "holds": 657,
+          "holds": 656,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-American%20Hagwon%20Min%20Jin%20Lee/page-1"
         },
@@ -30065,7 +30071,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 3,
+          "copies_available": 2,
           "copies_owned": 5,
           "holds": 0,
           "reason": "ok",
@@ -30101,7 +30107,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 229,
-          "holds": 965,
+          "holds": 972,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Whistler%20Ann%20Patchett/page-1"
         },
@@ -30109,7 +30115,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 278,
+          "holds": 277,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Whistler%20Ann%20Patchett/page-1"
         }
@@ -30147,7 +30153,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 69,
-          "holds": 2176,
+          "holds": 2178,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Theo%20of%20Golden%20Allen%20Levi/page-1"
         },
@@ -30155,7 +30161,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 195,
-          "holds": 837,
+          "holds": 828,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Theo%20of%20Golden%20Allen%20Levi/page-1"
         },
@@ -30173,7 +30179,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 70,
-          "holds": 2913,
+          "holds": 2909,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Theo%20of%20Golden%20Allen%20Levi/page-1"
         },
@@ -30181,7 +30187,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 218,
-          "holds": 1387,
+          "holds": 1381,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Theo%20of%20Golden%20Allen%20Levi/page-1"
         },
@@ -30337,7 +30343,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 70,
-          "holds": 766,
+          "holds": 763,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Kin%20Tayari%20Jones/page-1"
         },
@@ -30345,7 +30351,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 89,
-          "holds": 696,
+          "holds": 698,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Kin%20Tayari%20Jones/page-1"
         },
@@ -30353,7 +30359,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 62,
+          "holds": 63,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Kin%20Tayari%20Jones/page-1"
         }
@@ -30402,7 +30408,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 39,
+          "holds": 38,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Anniversary%20Alex%20Finlay/page-1"
         },
@@ -30546,7 +30552,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 9,
+          "copies_available": 12,
           "copies_owned": 41,
           "holds": 0,
           "reason": "ok",
@@ -30564,7 +30570,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 3,
+          "holds": 4,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Upward%20Bound%20Woody%20Brown/page-1"
         }
@@ -30818,7 +30824,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 14,
-          "holds": 9,
+          "holds": 10,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Buried%20Giant%20Kazuo%20Ishiguro/page-1"
         },
@@ -30844,7 +30850,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 37,
+          "holds": 35,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Buried%20Giant%20Kazuo%20Ishiguro/page-1"
         },
@@ -31145,8 +31151,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 46,
           "holds": 0,
           "reason": "ok",
@@ -31154,7 +31160,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 31,
+          "copies_available": 28,
           "copies_owned": 75,
           "holds": 0,
           "reason": "ok",
@@ -31174,7 +31180,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 70,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Careless%20People%20Sarah%20Wynn-Williams/page-1"
         },
@@ -31348,7 +31354,7 @@
     {
       "title": "The Loneliness of Sonia and Sunny",
       "author": "Kiran Desai",
-      "isbn": "9780307700155",
+      "isbn": "9789403137292",
       "added_at": "2026-06-15T14:44:02.354355+00:00",
       "cover": "https://assets.hardcover.app/edition/32160797/790cdbdf58c55c32311d34efe29e8f7d00e28ee8.jpeg",
       "description": "When Sonia and Sunny first glimpse each other on an overnight train, they are immediately captivated yet also embarrassed by the fact that their grandparents had once tried to matchmake them, a clumsy meddling that served only to drive Sonia and Sunny apart.  Sonia, an aspiring novelist who recently completed her studies in the snowy mountains of Vermont, has returned to her family in India. She fears that she is haunted by a dark spell cast by an artist to whom she had once turned for intimacy and inspiration. Sunny, a struggling journalist resettled in New York City, is attempting to flee his imperious mother and the violence of his warring clan. Uncertain of their future, Sonia and Sunny embark on a search for happiness together as they confront the many alienations of our modern world.  The Loneliness of Sonia and Sunny is the sweeping tale of two young people navigating the many forces that shape their lives: country, class, race, history, and the complicated bonds that link one generation to the next. A love story, a family saga, and a rich novel of ideas, it is the most ambitious and accomplished work yet by one of our greatest novelists.",
@@ -31361,7 +31367,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 25,
-          "holds": 11,
+          "holds": 12,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Loneliness%20of%20Sonia%20and%20Sunny%20Kiran%20Desai/page-1"
         },
@@ -31369,7 +31375,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 30,
-          "holds": 12,
+          "holds": 13,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Loneliness%20of%20Sonia%20and%20Sunny%20Kiran%20Desai/page-1"
         },
@@ -31536,7 +31542,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 7,
+          "copies_available": 6,
           "copies_owned": 20,
           "holds": 0,
           "reason": "ok",
@@ -31544,7 +31550,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 18,
+          "copies_available": 17,
           "copies_owned": 30,
           "holds": 0,
           "reason": "ok",
@@ -31570,7 +31576,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 24,
+          "copies_available": 23,
           "copies_owned": 31,
           "holds": 0,
           "reason": "ok",
@@ -31651,10 +31657,10 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 9,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-A%20Darker%20Shade%20of%20Magic%20V.%20E.%20Schwab/page-1"
         },
@@ -31677,8 +31683,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 7,
           "holds": 0,
           "reason": "ok",
@@ -31688,7 +31694,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 13,
+          "holds": 14,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-A%20Darker%20Shade%20of%20Magic%20V.%20E.%20Schwab/page-1"
         },
@@ -31769,7 +31775,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 12,
+          "holds": 11,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Come%20Closer%20Sara%20Gran/page-1"
         },
@@ -31828,7 +31834,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 4,
+          "copies_available": 3,
           "copies_owned": 32,
           "holds": 1,
           "reason": "ok",
@@ -31845,8 +31851,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 3,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 53,
           "holds": 0,
           "reason": "ok",
@@ -31996,7 +32002,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 9,
+          "copies_available": 8,
           "copies_owned": 21,
           "holds": 0,
           "reason": "ok",
@@ -32022,7 +32028,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 29,
           "holds": 0,
           "reason": "ok",
@@ -32068,7 +32074,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 6,
           "holds": 0,
           "reason": "ok",
@@ -32096,7 +32102,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 14,
+          "holds": 13,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Dream%20Count%20Chimamanda%20Ngozi%20Adichie/page-1"
         },
@@ -32166,8 +32172,8 @@
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Kind%20Worth%20Killing%20Peter%20Swanson/page-1"
         },
         "Alexandria Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -32380,8 +32386,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 7,
           "holds": 0,
           "reason": "ok",
@@ -32403,8 +32409,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 9,
           "holds": 0,
           "reason": "ok",
@@ -32515,7 +32521,7 @@
     {
       "title": "The Lamb",
       "author": "Lucy Rose",
-      "isbn": "9781399619752",
+      "isbn": "9781399619738",
       "added_at": "2026-06-15T14:43:59.441959+00:00",
       "cover": "https://assets.hardcover.app/edition/31794677/cffc4389a89dd30f3a8750f5d7201e3bc8b33eac.jpeg",
       "description": "From an incendiary new talent, a contemporary queer folktale about a mother and daughter living in the woods, for fans of Angela Carter, Margaret Atwood, and Julia Armfield.  Margot and Mama have lived by the forest ever since Margot can remember.  When Margot is not at school, they spend quiet days together in their cottage, waiting for strangers to knock on their door. Strays, Mama calls them. People who have strayed too far from the road. Mama loves the strays. She feeds them wine, keeps them warm. Then she satisfies her burning appetite by picking apart their bodies.  But Mama\u2019s want is stronger than her hunger sometimes, and when a beautiful, white-toothed stray named Eden turns up in the heart of a snowstorm, Margot must confront the shifting dynamics of her family, untangle her own desires, and make her bid for freedom.  With this gothic coming-of-age tale, debut novelist Lucy Rose explores how women swallow their anger, desire, and animal instincts\u2014and wrings the relationship between mother and daughter until blood drips from it.",
@@ -32530,9 +32536,9 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 2,
+          "copies_available": 1,
           "copies_owned": 7,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Lamb%20Lucy%20Rose/page-1"
         },
@@ -32540,7 +32546,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 3,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Lamb%20Lucy%20Rose/page-1"
         },
@@ -32555,7 +32561,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 9,
+          "holds": 8,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Lamb%20Lucy%20Rose/page-1"
         },
@@ -32682,7 +32688,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 2,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Stag%20Dance%20Torrey%20Peters/page-1"
         },
@@ -32690,7 +32696,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 7,
+          "holds": 6,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Stag%20Dance%20Torrey%20Peters/page-1"
         },
@@ -32729,7 +32735,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 12,
-          "holds": 15,
+          "holds": 16,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Buffalo%20Hunter%20Hunter%20Stephen%20Graham%20Jones/page-1"
         },
@@ -32755,7 +32761,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 17,
-          "holds": 67,
+          "holds": 68,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Buffalo%20Hunter%20Hunter%20Stephen%20Graham%20Jones/page-1"
         },
@@ -32833,7 +32839,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 13,
+          "copies_available": 12,
           "copies_owned": 23,
           "holds": 1,
           "reason": "ok",
@@ -32859,7 +32865,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 20,
+          "copies_available": 19,
           "copies_owned": 26,
           "holds": 0,
           "reason": "ok",
@@ -32998,7 +33004,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 9,
-          "holds": 11,
+          "holds": 10,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Devils%20Joe%20Abercrombie/page-1"
         },
@@ -33300,8 +33306,8 @@
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Creation%20Lake%20Rachel%20Kushner/page-1"
         },
         "Alexandria Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -33474,7 +33480,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 20,
+          "holds": 19,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Seventh%20Floor%20David%20McCloskey/page-1"
         },
@@ -33500,7 +33506,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 2,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Seventh%20Floor%20David%20McCloskey/page-1"
         },
@@ -33532,7 +33538,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 11,
+          "copies_available": 12,
           "copies_owned": 20,
           "holds": 0,
           "reason": "ok",
@@ -33616,8 +33622,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -33658,7 +33664,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 8,
-          "holds": 16,
+          "holds": 17,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Safekeep%20Yael%20van%20der%20Wouden/page-1"
         },
@@ -33666,7 +33672,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 22,
+          "holds": 20,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Safekeep%20Yael%20van%20der%20Wouden/page-1"
         },
@@ -33692,7 +33698,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 15,
+          "holds": 14,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Safekeep%20Yael%20van%20der%20Wouden/page-1"
         },
@@ -34003,8 +34009,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 1,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 4,
           "holds": 0,
           "reason": "ok",
@@ -34861,7 +34867,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -34920,7 +34926,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-The%20Likeness%20Tana%20French/page-1"
         }
@@ -35058,7 +35064,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 0,
+          "holds": 1,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-The%20Grace%20of%20Kings%20Ken%20Liu/page-1"
         }
@@ -35291,7 +35297,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 9,
+          "holds": 8,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Left%20Hand%20of%20Darkness%20Ursula%20K.%20Le%20Guin/page-1"
         },
@@ -35317,7 +35323,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 15,
+          "holds": 17,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Left%20Hand%20of%20Darkness%20Ursula%20K.%20Le%20Guin/page-1"
         },
@@ -35512,7 +35518,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 11,
-          "holds": 86,
+          "holds": 84,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Nuclear%20War%3A%20A%20Scenario%20Annie%20Jacobsen/page-1"
         },
@@ -35520,7 +35526,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 20,
-          "holds": 44,
+          "holds": 43,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Nuclear%20War%3A%20A%20Scenario%20Annie%20Jacobsen/page-1"
         },
@@ -35538,7 +35544,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 15,
-          "holds": 139,
+          "holds": 140,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Nuclear%20War%3A%20A%20Scenario%20Annie%20Jacobsen/page-1"
         },
@@ -35603,16 +35609,16 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 7,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-I%20Am%20Pilgrim%20Terry%20Hayes/page-1"
         },
         "Montgomery County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 7,
           "holds": 0,
           "reason": "ok",
@@ -35695,7 +35701,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 11,
+          "holds": 10,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Grapes%20of%20Wrath%20John%20Steinbeck/page-1"
         },
@@ -35718,10 +35724,10 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": true,
-          "copies_available": 2,
+          "available": false,
+          "copies_available": 0,
           "copies_owned": 3,
-          "holds": 0,
+          "holds": 4,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Grapes%20of%20Wrath%20John%20Steinbeck/page-1"
         },
@@ -35833,7 +35839,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 9,
+          "holds": 10,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Winter%20People%20Jennifer%20McMahon/page-1"
         },
@@ -36294,7 +36300,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 8,
+          "holds": 9,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Iron%20Lake%20Chandler%2C%20David/page-1"
         },
@@ -36302,7 +36308,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 8,
+          "holds": 7,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Iron%20Lake%20Chandler%2C%20David/page-1"
         },
@@ -36330,7 +36336,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 4,
+          "copies_available": 3,
           "copies_owned": 59,
           "holds": 2,
           "reason": "ok",
@@ -36345,8 +36351,8 @@
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-James%20Percival%20Everett/page-1"
         },
         "Alexandria Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -36445,7 +36451,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 4,
+          "holds": 5,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Hunter%20Tana%20French/page-1"
         },
@@ -36672,7 +36678,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 21,
+          "copies_available": 20,
           "copies_owned": 26,
           "holds": 0,
           "reason": "ok",
@@ -36845,8 +36851,8 @@
       },
       "audio_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 5,
           "holds": 0,
           "reason": "ok",
@@ -37266,7 +37272,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 20,
+          "holds": 21,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Interestings%20Meg%20Wolitzer/page-1"
         },
@@ -37803,7 +37809,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 60,
+          "holds": 64,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Martyr%21%20Kaveh%20Akbar/page-1"
         },
@@ -37819,7 +37825,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 1,
-          "holds": 12,
+          "holds": 11,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/alexandria/search/query-Martyr%21%20Kaveh%20Akbar/page-1"
         }
@@ -37837,7 +37843,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 10,
-          "holds": 61,
+          "holds": 63,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Martyr%21%20Kaveh%20Akbar/page-1"
         },
@@ -37959,7 +37965,7 @@
       "ebook_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 3,
+          "copies_available": 2,
           "copies_owned": 8,
           "holds": 0,
           "reason": "ok",
@@ -37981,7 +37987,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 5,
-          "holds": 15,
+          "holds": 16,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Prodigal%20Summer%20Barbara%20Kingsolver/page-1"
         },
@@ -37989,7 +37995,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 4,
-          "holds": 8,
+          "holds": 7,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Prodigal%20Summer%20Barbara%20Kingsolver/page-1"
         },
@@ -38049,7 +38055,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 14,
+          "copies_available": 12,
           "copies_owned": 17,
           "holds": 0,
           "reason": "ok",
@@ -38211,7 +38217,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 5,
+          "copies_available": 3,
           "copies_owned": 6,
           "holds": 0,
           "reason": "ok",
@@ -38410,7 +38416,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 8,
-          "holds": 4,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Things%20They%20Carried%20Tim%20O%27Brien/page-1"
         },
@@ -38855,8 +38861,8 @@
       ],
       "ebook_availability": {
         "Fairfax County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 2,
           "holds": 0,
           "reason": "ok",
@@ -39017,7 +39023,7 @@
       "audio_availability": {
         "Fairfax County Public Library": {
           "available": true,
-          "copies_available": 1,
+          "copies_available": 2,
           "copies_owned": 3,
           "holds": 0,
           "reason": "ok",
@@ -39068,8 +39074,8 @@
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Pride%20and%20Prejudice%20Tony%20Tanner/page-1"
         },
         "Alexandria Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 1,
           "holds": 1,
           "reason": "ok",
@@ -39234,7 +39240,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 6,
-          "holds": 2,
+          "holds": 3,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Breaking%20the%20Habit%20of%20Being%20Yourself%3A%20How%20to%20Lose%20Your%20Mind%20and%20Create%20a%20New%20One%20Joe%20Dispenza/page-1"
         },
@@ -39490,7 +39496,7 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 15,
+          "copies_available": 13,
           "copies_owned": 24,
           "holds": 0,
           "reason": "ok",
@@ -39848,8 +39854,8 @@
         },
         "Montgomery County Public Library": {
           "available": true,
-          "copies_available": 33,
-          "copies_owned": 35,
+          "copies_available": 32,
+          "copies_owned": 34,
           "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Orbital%20Samantha%20Harvey/page-1"
@@ -40381,7 +40387,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 14,
-          "holds": 11,
+          "holds": 12,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Thinking%2C%20Fast%20and%20Slow%20Daniel%20Kahneman/page-1"
         },
@@ -40446,7 +40452,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 10,
-          "holds": 48,
+          "holds": 49,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Sula%20Toni%20Morrison/page-1"
         },
@@ -40519,8 +40525,8 @@
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-Eragon%20Christopher%20Paolini/page-1"
         },
         "Alexandria Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 1,
           "holds": 0,
           "reason": "ok",
@@ -40547,7 +40553,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 17,
-          "holds": 54,
+          "holds": 53,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Bluest%20Eye%20Toni%20Morrison/page-1"
         },
@@ -40581,7 +40587,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 10,
-          "holds": 48,
+          "holds": 49,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/mcplmd/search/query-The%20Bluest%20Eye%20Toni%20Morrison/page-1"
         },
@@ -40807,7 +40813,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 2,
-          "holds": 1,
+          "holds": 2,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-The%20Sound%20and%20the%20Fury%20William%20Faulkner/page-1"
         },
@@ -41146,7 +41152,7 @@
     {
       "title": "The Coma",
       "author": "Alex Garland",
-      "isbn": "9780571223107",
+      "isbn": "9780571223084",
       "added_at": "2026-06-15T14:43:34.543382+00:00",
       "cover": "https://assets.hardcover.app/external_data/3345360/e641351b15c7bdc0f2d5a659127971b7ed653b1d.jpeg",
       "description": "Having been attacked on the Underground, a man wakes up in a hospital and begins to question his emergence from a coma.",
@@ -41216,8 +41222,8 @@
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-1Q84%20Haruki%20Murakami/page-1"
         },
         "Montgomery County Public Library": {
-          "available": false,
-          "copies_available": 0,
+          "available": true,
+          "copies_available": 1,
           "copies_owned": 10,
           "holds": 0,
           "reason": "ok",
@@ -41290,7 +41296,7 @@
           "available": false,
           "copies_available": 0,
           "copies_owned": 3,
-          "holds": 2,
+          "holds": 0,
           "reason": "ok",
           "libby_url": "https://libbyapp.com/library/fairfax/search/query-Bag%20of%20Bones%20Stephen%20King/page-1"
         },
